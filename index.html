@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yalla Gouna | يلا جونا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body> 
+<header class="yg-navbar" id="top">
+  <div class="yg-navbar-inner">
+    <!-- اللوجو والاسم -->
+    <a href="#top" class="yg-brand">
+      <img src="logo.png" alt="Yalla Gouna" class="yg-brand-logo">
+      <div class="yg-brand-text">
+        <span class="yg-brand-name">Yalla Gouna</span>
+        <span class="yg-brand-tagline">Your Experience Starts Here</span>
+      </div>
+    </a>
+
+    <!-- روابط التنقل -->
+    <nav class="yg-nav-links" aria-label="Main Navigation">
+      <a href="#top" class="yg-nav-link active" data-i18n="nav_home">Home</a>
+      <a href="#programs" class="yg-nav-link" data-i18n="nav_programs">Our Programs ▾</a>
+      <a href="#contact" class="yg-nav-link" data-i18n="nav_contact">Contact</a>
+    </nav>
+
+    <!-- اللغات + زرار الحجز -->
+    <div class="yg-nav-right">
+      <div class="lang-switcher yg-flags" aria-label="Language Selector">
+        <button type="button" class="lang-btn flag-btn active" data-lang="en" title="English">🇬🇧</button>
+        <button type="button" class="lang-btn flag-btn" data-lang="ar" title="العربية">🇪🇬</button>
+        <button type="button" class="lang-btn flag-btn" data-lang="de" title="Deutsch">🇩🇪</button>
+        <button type="button" class="lang-btn flag-btn" data-lang="ru" title="Русский">🇷🇺</button>
+      </div>
+
+     
+
+ 
+
+  <main id="top">
+ <header class="yg-navbar" id="top">
+  
+   
+
+   
+
+      <a href="#booking" class="yg-book-btn" data-i18n="nav_book">
+        <span class="yg-wa-circle">💬</span>
+        <span>Book Now</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero yg-hero-banner">
+    <div class="yg-hero-overlay"></div>
+    <div class="yg-hero-content">
+      <h1 class="yg-hero-title" data-i18n="hero_title">
+        Discover El Gouna<br>
+        Your Way
+      </h1>
+      <p class="yg-hero-subtitle" data-i18n="hero_subtitle">
+        Your experience starts here.
+      </p>
+     
+     
+  </section>
+
+    <section id="programs" class="section programs-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="programs_title">البرامج المميزة</h2>
+          <p data-i18n="programs_subtitle">اختار التجربة المناسبة لمودك وجدولك في الجونة.</p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card">
+            <span class="card-tag">01</span>
+            <h3 data-i18n="prog_roam_title">جولة حرة في الجونة</h3>
+            <p data-i18n="prog_roam_desc">
+              لف براحتك في المارينا والداون تاون وبرج الجولف مع ترشيحات لأحلى الأماكن والقهاوي وأماكن التصوير.
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary full-width"
+              data-select-program="prog_roam_title"
+              data-i18n="prog_select_btn"
+            >
+              اختيار وحجز
+            </button>
+          </article>
+
+          <article class="program-card">
+            <span class="card-tag">02</span>
+            <h3 data-i18n="prog_yacht_title">رحلة يخت ودلافين اليوم الكامل</h3>
+            <p data-i18n="prog_yacht_desc">
+              إبحار في مياه البحر الأحمر الصافية مع فرصة مشاهدة الدلافين وزيارة الجزر والاستمتاع بيوم بحري متكامل.
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary full-width"
+              data-select-program="prog_yacht_title"
+              data-i18n="prog_select_btn"
+            >
+              اختيار وحجز
+            </button>
+          </article>
+
+          <article class="program-card">
+            <span class="card-tag">03</span>
+            <h3 data-i18n="prog_night_title">سهرات الخميس والجمعة</h3>
+            <p data-i18n="prog_night_desc">
+              عيش طاقة الويك إند في الجونة مع أمسيات مميزة في أماكن مثل نويرة وأبرز سهرات الجونة.
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary full-width"
+              data-select-program="prog_night_title"
+              data-i18n="prog_select_btn"
+            >
+              اختيار وحجز
+            </button>
+          </article>
+
+          <article class="program-card">
+            <span class="card-tag">04</span>
+            <h3 data-i18n="prog_villa_title">فيلات وإقامات ساحلية</h3>
+            <p data-i18n="prog_villa_desc">
+              استمتع بإقامة مريحة في فيلات ووحدات مختارة في الجونة للعائلات والأصدقاء ورحلات الويك إند.
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary full-width"
+              data-select-program="prog_villa_title"
+              data-i18n="prog_select_btn"
+            >
+              اختيار وحجز
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section how-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="how_title">خطوات الحجز</h2>
+          <p data-i18n="how_subtitle">خطوات بسيطة وسريعة وتنسيق مباشر معك.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <h3 data-i18n="step1_title">١. اختار البرنامج</h3>
+            <p data-i18n="step1_desc">حدد جولة حرة، رحلة يخت، سهرة ويك إند، أو إقامة فيلا.</p>
+          </div>
+          <div class="step-card">
+            <h3 data-i18n="step2_title">٢. سجل بياناتك</h3>
+            <p data-i18n="step2_desc">اكتب اسمك ورقم الواتساب والتاريخ المناسب وعدد الأفراد ومكان التحرك.</p>
+          </div>
+          <div class="step-card">
+            <h3 data-i18n="step3_title">٣. أكد على واتساب</h3>
+            <p data-i18n="step3_desc">ملخص الحجز بيتجهز فوراً على واتساب للتأكيد والتنسيق السريع.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking-section">
+      <div class="container booking-wrapper">
+        <div class="section-header">
+          <h2 data-i18n="book_title">طلب حجز مباشر</h2>
+          <p data-i18n="book_subtitle">املأ بياناتك بالأسفل وهنرتب معك باقي التفاصيل مباشرة عبر واتساب.</p>
+        </div>
+
+        <form id="booking-form" class="booking-form">
+          <div class="form-group">
+            <label for="program-select" data-i18n="label_program">البرنامج المختار</label>
+            <select id="program-select" name="program" required>
+              <option value="prog_roam_title" data-i18n-option="prog_roam_title">جولة حرة في الجونة</option>
+              <option value="prog_yacht_title" data-i18n-option="prog_yacht_title">رحلة يخت ودلافين اليوم الكامل</option>
+              <option value="prog_night_title" data-i18n-option="prog_night_title">سهرات الخميس والجمعة</option>
+              <option value="prog_villa_title" data-i18n-option="prog_villa_title">فيلات وإقامات ساحلية</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-name" data-i18n="label_name">الاسم بالكامل</label>
+              <input type="text" id="client-name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="client-phone" data-i18n="label_phone">رقم الهاتف / واتساب</label>
+              <input type="tel" id="client-phone" name="phone" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-date" data-i18n="label_date">التاريخ المفضل</label>
+              <input type="date" id="client-date" name="date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="client-guests" data-i18n="label_guests">عدد الأفراد</label>
+              <input type="number" id="client-guests" name="guests" min="1" value="2" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="client-pickup" data-i18n="label_pickup">مكان التحرك (مثال: الغردقة / فندق / الجونة)</label>
+            <input type="text" id="client-pickup" name="pickup" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width" data-i18n="btn_confirm">
+            إرسال الطلب عبر واتساب
+          </button>
+        </form>
+
+        <div id="booking-confirmation" class="confirmation-box hidden">
+          <h3 data-i18n="confirm_title">ملخص الحجز جاهز</h3>
+          <p data-i18n="confirm_text">
+            تم تجهيز تفاصيل طلبك بالأسفل. إذا لم يفتح واتساب تلقائياً، اضغط على الزر للإرسال الآن.
+          </p>
+          <pre id="confirmation-summary" class="confirmation-summary"></pre>
+          <a
+            id="open-whatsapp-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+            data-i18n="btn_open_wa"
+          >
+            افتح واتساب الآن
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a
+    id="floating-whatsapp"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="WhatsApp"
+  >
+    <span data-i18n="wa_general_chat">واتساب</span>
+  </a>
+
+  <script src="script.js"></script>
+ <footer class="yg-wave-footer" dir="ltr">
+  <!-- موجات البحر العلوية -->
+  <div class="yg-waves" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path class="yg-wave-back" d="M0,32 C240,85 480,0 720,42 C960,84 1200,12 1440,48 L1440,90 L0,90 Z"></path>
+      <path class="yg-wave-front" d="M0,52 C320,10 560,82 880,38 C1120,6 1290,68 1440,36 L1440,90 L0,90 Z"></path>
+    </svg>
+  </div>
+
+  <!-- المحتوى الرئيسي للفوتر -->
+  <div class="yg-footer-main">
+    <div class="yg-footer-container">
+
+      <!-- اللوجو والاسم -->
+      <div class="yg-footer-brand">
+        <img src="logo.png" alt="Yalla Gouna Logo" class="yg-footer-logo">
+        <div class="yg-footer-brand-text">
+          <span class="yg-brand-name">Yalla Gouna</span>
+          <span class="yg-brand-tagline">Your Experience Starts Here</span>
+        </div>
+      </div>
+
+      <span class="yg-footer-divider"></span>
+
+      <!-- Contact Us: واتساب + إيميل -->
+      <div class="yg-footer-col">
+        <h3 class="yg-footer-heading">Contact Us</h3>
+        <ul class="yg-contact-list">
+          <li>
+            <a href="https://wa.me/201554679616" target="_blank" rel="noopener noreferrer" class="yg-contact-link">
+              <span class="yg-icon-badge yg-wa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.24-8.43zM12.08 21.8a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.86 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                </svg>
+              </span>
+              <span>+20 155 467 9616</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:yallagouna12@gmail.com" class="yg-contact-link">
+              <span class="yg-icon-badge yg-mail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+              </span>
+              <span>info@yallagouna.com</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <span class="yg-footer-divider"></span>
+
+      <!-- Follow Us: إنستغرام شغال -->
+      <div class="yg-footer-col">
+        <h3 class="yg-footer-heading">Follow Us</h3>
+        <div class="yg-social-row">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="yg-social-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- رسالة الترحيب والنخلة في اليمين -->
+      <div class="yg-footer-promo">
+        <div class="yg-promo-text">
+          <p class="yg-promo-title">See you in El Gouna!</p>
+          <span class="yg-promo-arc" aria-hidden="true"></span>
+        </div>
+        <svg class="yg-palm-icon" viewBox="0 0 64 80" width="44" height="56" aria-hidden="true">
+          <path d="M31 76 C30 56, 33 40, 35 24" stroke="#f4f8fb" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+          <path d="M35 24 C24 14, 10 16, 4 25 C14 23, 24 24, 35 24 Z" fill="#f4f8fb"/>
+          <path d="M35 24 C28 9, 16 4, 8 9 C16 12, 25 17, 35 24 Z" fill="#f4f8fb"/>
+          <path d="M35 24 C42 9, 54 6, 61 13 C52 14, 43 18, 35 24 Z" fill="#f4f8fb"/>
+          <path d="M35 24 C47 17, 58 22, 61 32 C52 28, 43 26, 35 24 Z" fill="#f4f8fb"/>
+          <path d="M35 24 C25 22, 14 28, 10 38 C18 32, 26 28, 35 24 Z" fill="#f4f8fb"/>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- الشريط السفلي للحقوق والروابط -->
+  <div class="yg-footer-bottom">
+    <div class="yg-footer-container yg-bottom-inner">
+      <p class="yg-copyright">© 2026 Yalla Gouna. All rights reserved.</p>
+      <nav class="yg-legal-links" aria-label="Footer navigation">
+        <a href="#privacy">Privacy Policy</a>
+        <span>|</span>
+        <a href="#terms">Terms & Conditions</a>
+        <span>|</span>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
